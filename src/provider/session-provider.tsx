@@ -12,7 +12,6 @@ export default function SessionProvider({ children }: { children: ReactNode }) {
       setSession(session);
     });
   }, []);
-  return <GlobalLoader />;
 
   if (!isSessionLoaded) return <GlobalLoader />;
 
